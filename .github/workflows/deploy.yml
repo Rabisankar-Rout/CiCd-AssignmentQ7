@@ -37,5 +37,3 @@ jobs:
       - name: Simulate deployment
         run: |
           nohup python3 -m http.server 8000 &
-
-      
